@@ -3,6 +3,7 @@
    - Frigid Vol. 3 Soundtrack
       - Enjoy 10 more new ambient tracks!
    - Fixed Fragile Ice block tag issues
+- You can now access the GitHub changelog wiki page from main menu
 
 ## 2.1.0-OPEN-BETA-2
 - Updated most mods to their latest version
