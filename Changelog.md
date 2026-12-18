@@ -2,6 +2,7 @@
 - Updated most mods to their latest version
    - Frigid Vol. 3 Soundtrack
       - Enjoy 10 more new ambient tracks!
+   - Fixed Fragile Ice block tag issues
 
 ## 2.1.0-OPEN-BETA-2
 - Updated most mods to their latest version
